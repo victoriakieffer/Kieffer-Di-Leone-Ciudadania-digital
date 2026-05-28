@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Discapacidad Visual | Ciudadanía Digital</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <nav class="navbar" aria-label="Navegación principal">
+        <div class="logo"><span>ISC</span> Proyecto Accesibilidad</div>
+        <ul class="nav-links">
+            <li><a href="index.html">Inicio</a></li>
+            <li><a href="visual.html" class="active" aria-current="page">Visual</a></li>
+            <li><a href="auditiva.html">Auditiva</a></li>
+            <li><a href="motriz.html">Motriz</a></li>
+        </ul>
+    </nav>
+
+    <header class="hero">
+        <div class="hero-content">
+            <h1>Inclusión Más Allá de los Ojos</h1>
+            <p class="subtitle">Grupo A: Personas No Videntes y Baja Visión</p>
+        </div>
+    </header>
+
+    <main class="container">
+        <section class="intro-section">
+            <div class="text-content">
+<h2>¿Cómo navegan por Internet?</h2>
+<p>Las personas con discapacidad visual total o severa prescinden del mouse. Navegan exclusivamente con el <strong>teclado</strong> (usando la tecla Tabulador y las flechas) en combinación con un software de asistencia técnica.</p>
+
+<p>Este sistema traduce la pantalla a voz o código Braille. Por ende, un código limpio, ordenado de forma semántica y con descripciones textuales en las imágenes es indispensable para garantizar su autonomía.</p>
+            </div>
+            <div class="image-content">
+                <img src="https://media.istockphoto.com/id/2167368841/es/foto/un-joven-alegre-con-discapacidad-visual-disfruta-de-la-m%C3%BAsica-en-un-ambiente-soleado-al-aire.jpg?s=612x612&w=0&k=20&c=4b4Q90JZxlLMZ9Is9esYt_QdCTBQORx77vdW1WXtbKM=" alt="Persona usando tecnología asistiva en una computadora">
+            </div>
+        </section>
+
+        <section class="reflection-section">
+            <div class="card">
+                <h2>Herramientas y Leyes Clave</h2>
+                <div class="reflection-text">
+                    <p><strong>¿Qué es un lector de pantalla?</strong> Es un programa que "lee" en voz alta el texto, los botones y los enlaces de una pantalla. Si una imagen no tiene una descripción (el famoso atributo <code>alt</code> en HTML), el lector solo dice "imagen.jpg" y la persona se pierde de todo. Ejemplos de esto son NVDA (para Windows), JAWS o VoiceOver (que viene en los iPhones).</p>
+                    
+                    <p><strong>¿Qué son las etiquetas ARIA?</strong> Son atributos que les sumamos al HTML cuando las etiquetas comunes no alcanzan. Le avisan al lector de pantalla qué hace exactamente un elemento moderno (por ejemplo, si un botón está desactivado con <code>aria-disabled</code> o si una zona cambia sola como un chat en vivo).</p>
+                    
+                    <p><strong>¿Qué dice la Ley Argentina?</strong> En nuestro país está la <strong>Ley 26.653 de Accesibilidad de la Información en las Páginas Web</strong>. Básicamente obliga a los organismos del Estado, empresas públicas y de servicios a que sus páginas sean 100% accesibles para personas con discapacidad. Está buenísimo que exista pero falta que se cumpla más</p>
+                    
+                    <p><strong>El toque de la IA:</strong> Hoy en día, la IA puede mirar una foto en una página web y generar una descripción automática súper detallada en milisegundos para el lector de pantalla, o resumir textos gigantescos para que la navegación sea mucho más rápida.</p>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <p>Desarrollo de Aplicaciones 2026</p>
+    </footer>
+</body>
+</html>
